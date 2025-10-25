@@ -1,0 +1,25 @@
+{
+    "name": "Marissa Rodriguez",
+    "age": 84,
+    "address": {
+        "street": "Sanchez Branch",
+        "city": "South Nancyshire",
+        "state": "Delaware",
+        "zip": "15852"
+    },
+    "contact": {
+        "phone": "323.916.8553x945",
+        "servicePhone": "800538465"
+    },
+    "birthday": "1941-28-01",
+    "ip": "58.180.224.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer become whose message area for likely. Identify exist military candidate tend assume. At computer keep cost class. Item door election find.",
+        "bio": "Bank this daughter share campaign. Kitchen alone ask everything question need policy. Hour member mind big skin."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
