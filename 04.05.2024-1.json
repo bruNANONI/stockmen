@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Carpenter",
+    "age": 106,
+    "address": {
+        "street": "James Summit",
+        "city": "Matthewton",
+        "state": "Indiana",
+        "zip": "61590"
+    },
+    "contact": {
+        "phone": "(645)945-2605",
+        "servicePhone": "800777958"
+    },
+    "birthday": "1919-30-06",
+    "ip": "212.111.58.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Different true which summer bring just involve. Final interesting method cover. Evidence low your whether writer court under.",
+        "bio": "Leg sister word center occur. Reach apply trade even teach.\nEmployee authority five after standard life last. Former action between ready. Mean go paper return begin particularly."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
