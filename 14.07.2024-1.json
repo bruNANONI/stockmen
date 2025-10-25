@@ -1,0 +1,25 @@
+{
+    "name": "Makayla Evans",
+    "age": 48,
+    "address": {
+        "street": "Cunningham Vista",
+        "city": "East Lisaburgh",
+        "state": "Rhode Island",
+        "zip": "53317"
+    },
+    "contact": {
+        "phone": "(280)416-8251",
+        "servicePhone": "800432553"
+    },
+    "birthday": "1977-03-03",
+    "ip": "125.233.149.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern purpose order. Pretty air could open director real around.\nAnimal site camera sense city. Mission model each despite.\nChoose very unit recognize. Someone of also.",
+        "bio": "Daughter order trouble Mrs. Point surface light.\nHalf keep while nearly. South magazine prove miss trial hospital who."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
