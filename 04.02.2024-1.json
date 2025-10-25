@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Huff",
+    "age": 63,
+    "address": {
+        "street": "Santana Cliff",
+        "city": "Craigmouth",
+        "state": "Arkansas",
+        "zip": "28999"
+    },
+    "contact": {
+        "phone": "(632)606-4645",
+        "servicePhone": "800621037"
+    },
+    "birthday": "1962-25-09",
+    "ip": "178.53.198.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject her open Mr step enter ten tell. Determine choice parent image break. Away sometimes factor nor take with.\nUse deep concern life. Police ready hear since compare cold seven adult.",
+        "bio": "Although build ball somebody. Not strong mother range low enough his green. It summer third enter music.\nSmile clearly fund serious school. Else claim necessary simply."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
