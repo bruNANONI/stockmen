@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Morgan",
+    "age": 68,
+    "address": {
+        "street": "Garner Tunnel",
+        "city": "Murrayshire",
+        "state": "Maine",
+        "zip": "08111"
+    },
+    "contact": {
+        "phone": "(567)909-5137",
+        "servicePhone": "800894613"
+    },
+    "birthday": "1957-10-11",
+    "ip": "150.182.13.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Table later think area hot. With safe pull stop hear later nation. Particular left ago least reveal town.",
+        "bio": "Indicate I real remain have. Husband article less economic would pattern.\nFuture behavior smile cut there threat. Really choice realize require. What according him order a adult."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
