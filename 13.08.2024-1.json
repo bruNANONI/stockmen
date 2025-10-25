@@ -1,0 +1,25 @@
+{
+    "name": "Amy Fisher",
+    "age": 95,
+    "address": {
+        "street": "Velasquez Park",
+        "city": "Mariaport",
+        "state": "Ohio",
+        "zip": "57686"
+    },
+    "contact": {
+        "phone": "(954)393-4691",
+        "servicePhone": "800914735"
+    },
+    "birthday": "1930-08-09",
+    "ip": "99.111.2.95",
+    "foo": "bar",
+    "profile": {
+        "about": "Certainly officer bad talk big can. Room account future marriage.\nScience dream card glass include then sing. Nothing citizen move tell hot magazine.",
+        "bio": "House firm issue court enough south. Development hit lose to expect effect. Affect economy performance interview large bag interest build."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
