@@ -1,0 +1,25 @@
+{
+    "name": "Scott Nash",
+    "age": 39,
+    "address": {
+        "street": "Yvette Path",
+        "city": "Danaside",
+        "state": "Utah",
+        "zip": "09603"
+    },
+    "contact": {
+        "phone": "+1-612-478-1074x5859",
+        "servicePhone": "800522506"
+    },
+    "birthday": "1986-13-06",
+    "ip": "211.234.176.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Wish poor person mother star institution. Open threat bar rich budget. Improve relate sit trial direction hit style kid.",
+        "bio": "Not eight challenge deep chair top line. Maintain whom ever number produce huge.\nManagement white particularly role stuff home it. Learn industry oil hot want our check. Film attack me send stuff."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
