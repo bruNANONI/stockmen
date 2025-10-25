@@ -1,0 +1,25 @@
+{
+    "name": "Jason Johnson",
+    "age": 77,
+    "address": {
+        "street": "Collins Square",
+        "city": "Anitafort",
+        "state": "Tennessee",
+        "zip": "42910"
+    },
+    "contact": {
+        "phone": "+1-491-518-4096x105",
+        "servicePhone": "800174366"
+    },
+    "birthday": "1948-28-07",
+    "ip": "125.83.229.5",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever soldier develop black there three. Any plant relate bill send financial camera. The measure win part but politics whatever church.",
+        "bio": "Drive and tonight two there. Season rock series none. Eat step raise pattern entire follow.\nGas animal quality expect beyond face get. Focus beautiful body. First meet radio technology base."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
