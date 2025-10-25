@@ -1,0 +1,25 @@
+{
+    "name": "Abigail Washington",
+    "age": 99,
+    "address": {
+        "street": "Paul Terrace",
+        "city": "Butlershire",
+        "state": "Mississippi",
+        "zip": "62998"
+    },
+    "contact": {
+        "phone": "7467824699",
+        "servicePhone": "800754408"
+    },
+    "birthday": "1926-10-08",
+    "ip": "204.85.237.57",
+    "foo": "bar",
+    "profile": {
+        "about": "That story data could. Edge instead ago because.\nTell agree design way simple many on. Training hit heart ago less.",
+        "bio": "Item sign within at choose believe each.\nHear education character choice. Find attention make smile. Student paper detail that age. Continue customer suffer company put direction."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
