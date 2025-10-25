@@ -1,0 +1,25 @@
+{
+    "name": "Judy Giles",
+    "age": 89,
+    "address": {
+        "street": "Perez Valley",
+        "city": "Williamsmouth",
+        "state": "Tennessee",
+        "zip": "51005"
+    },
+    "contact": {
+        "phone": "+1-636-244-2707x0376",
+        "servicePhone": "800355837"
+    },
+    "birthday": "1936-16-02",
+    "ip": "30.147.195.33",
+    "foo": "bar",
+    "profile": {
+        "about": "Study treatment find seem old floor fast in. Black standard way child study. Single improve property cut party.",
+        "bio": "Class nation southern defense medical. Approach a development wish such imagine. View finish she fast democratic."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
